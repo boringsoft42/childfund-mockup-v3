@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cola de excepciones del Prestador — pantalla C del Orquestador v3">
+  <title>Prestador · Cola del día · 28 mayo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Newsreader:ital,wght@1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="cola">
+
+  <div class="cola-app">
+
+    <!-- ============ SIDEBAR ============ -->
+    <aside class="cola-side">
+      <a href="index.html" class="cola-back">← Hub</a>
+      <div class="cola-brand">
+        <div class="brand-mark small"></div>
+        <div>
+          <div class="cola-brand-title">Orquestador</div>
+          <div class="cola-brand-sub">Outsourcing · Bolivia</div>
+        </div>
+      </div>
+
+      <div class="cola-who">
+        <div class="cola-who-name">Eliana Wendy P.</div>
+        <div class="cola-who-role">Outsourcing · revisora QA</div>
+      </div>
+
+      <nav class="cola-nav">
+        <div class="cola-nav-title">Procesos</div>
+        <ul>
+          <li class="active">
+            <span class="dot active"></span>
+            Enrolamiento
+            <span class="badge alert">14</span>
+          </li>
+          <li>
+            <span class="dot"></span>
+            Unavailable
+            <span class="badge">23</span>
+          </li>
+          <li>
+            <span class="dot"></span>
+            Welcome Letter
+            <span class="badge">47</span>
+          </li>
+          <li>
+            <span class="dot"></span>
+            Sponsor Letter
+            <span class="badge">12</span>
+          </li>
+          <li>
+            <span class="dot"></span>
+            Reply Letter
+            <span class="badge muted">—</span>
+          </li>
+          <li>
+            <span class="dot"></span>
+            Initiated Letter
+            <span class="badge muted">—</span>
+          </li>
+          <li>
+            <span class="dot"></span>
+            CPR
+            <span class="badge muted">—</span>
+          </li>
+          <li>
+            <span class="dot"></span>
+            DFC + TYL
+            <span class="badge">18</span>
+          </li>
+          <li>
+            <span class="dot"></span>
+            Desafiliación
+            <span class="badge alert mini">1</span>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="cola-stats">
+        <div class="cola-stat">
+          <div class="stat-val">+285%</div>
+          <div class="stat-lbl">capacidad recuperada<br>vs ayer manual</div>
+        </div>
+      </div>
+
+      <div class="cola-foot">
+        <span class="dot ok"></span> Anthropic + Gemini OK
+      </div>
+    </aside>
+
+    <!-- ============ MAIN COLUMN · LIST ============ -->
+    <main class="cola-main">
+
+      <header class="cola-head">
+        <div>
+          <div class="cola-crumb">Enrolamiento · Bolivia · 28 mayo 2026</div>
+          <h1>Cola de excepciones</h1>
+          <p class="cola-sub">El agente ya aprobó automáticamente lo limpio. Solo revisás lo que dudó.</p>
+        </div>
+        <div class="cola-tabs">
+          <button class="tab active">Pendientes <span class="tab-count">14</span></button>
+          <button class="tab">Hoy aprobados <span class="tab-count muted">33</span></button>
+          <button class="tab">Auditoría</button>
+        </div>
+      </header>
+
+      <section class="kpis">
+        <div class="kpi">
+          <div class="kpi-num">47</div>
+          <div class="kpi-lbl">enrolamientos llegaron hoy</div>
+        </div>
+        <div class="kpi ok">
+          <div class="kpi-num">33</div>
+          <div class="kpi-lbl">aprobados automáticamente → SF</div>
+          <div class="kpi-sub">tiempo agente: 11 seg promedio</div>
+        </div>
+        <div class="kpi warn">
+          <div class="kpi-num">11</div>
+          <div class="kpi-lbl">observación menor · necesitan tu ojo</div>
+        </div>
+        <div class="kpi alert">
+          <div class="kpi-num">3</div>
+          <div class="kpi-lbl">escalados a Cesia</div>
+        </div>
+      </section>
+
+      <ul class="case-list">
+
+        <li class="case selected">
+          <div class="case-left">
+            <span class="case-state warn"></span>
+            <div>
+              <div class="case-title">BO-04472 · Diego M. · 9 años</div>
+              <div class="case-meta">Cochabamba · Tupuraya · SL Wilma Q.</div>
+            </div>
+          </div>
+          <div class="case-right">
+            <span class="case-flag warn">Observación menor</span>
+            <span class="case-time">09:14</span>
+          </div>
+        </li>
+
+        <li class="case">
+          <div class="case-left">
+            <span class="case-state warn"></span>
+            <div>
+              <div class="case-title">BO-04473 · Carla F. · 7 años</div>
+              <div class="case-meta">Cochabamba · Tupuraya · SL Wilma Q.</div>
+            </div>
+          </div>
+          <div class="case-right">
+            <span class="case-flag warn">Foto · re-tomar</span>
+            <span class="case-time">09:21</span>
+          </div>
+        </li>
+
+        <li class="case">
+          <div class="case-left">
+            <span class="case-state alert"></span>
+            <div>
+              <div class="case-title">BO-04475 · Sebastián G. · 12 años</div>
+              <div class="case-meta">El Alto · Villa Esperanza · SL Marco L.</div>
+            </div>
+          </div>
+          <div class="case-right">
+            <span class="case-flag alert">DEP · override sospechoso</span>
+            <span class="case-time">09:38</span>
+          </div>
+        </li>
+
+        <li class="case">
+          <div class="case-left">
+            <span class="case-state warn"></span>
+            <div>
+              <div class="case-title">BO-04476 · Pamela C. · 5 años</div>
+              <div class="case-meta">Cochabamba · Tupuraya · SL Wilma Q.</div>
+            </div>
+          </div>
+          <div class="case-right">
+            <span class="case-flag warn">Narrativa · refinar</span>
+            <span class="case-time">10:02</span>
+          </div>
+        </li>
+
+        <li class="case">
+          <div class="case-left">
+            <span class="case-state alert"></span>
+            <div>
+              <div class="case-title">BO-04478 · Mateo Q. · 11 años</div>
+              <div class="case-meta">El Alto · Villa Esperanza · SL Marco L.</div>
+            </div>
+          </div>
+          <div class="case-right">
+            <span class="case-flag alert">Coherencia · cuidador</span>
+            <span class="case-time">10:15</span>
+          </div>
+        </li>
+
+        <li class="case">
+          <div class="case-left">
+            <span class="case-state warn"></span>
+            <div>
+              <div class="case-title">BO-04481 · Adriana M. · 8 años</div>
+              <div class="case-meta">La Paz · Centro · SL Rocío P.</div>
+            </div>
+          </div>
+          <div class="case-right">
+            <span class="case-flag warn">Foto · iluminación</span>
+            <span class="case-time">10:28</span>
+          </div>
+        </li>
+
+        <li class="case more">+ 8 casos más</li>
+
+      </ul>
+
+    </main>
+
+    <!-- ============ DETAIL COLUMN ============ -->
+    <aside class="cola-detail">
+
+      <header class="detail-head">
+        <div>
+          <div class="detail-id">BO-04472</div>
+          <div class="detail-name">Diego Mamani Q. · 9 años · Cochabamba</div>
+        </div>
+        <div class="detail-actions-mini">
+          <button class="icon" title="Anterior">↑</button>
+          <button class="icon" title="Siguiente">↓</button>
+        </div>
+      </header>
+
+      <div class="detail-body">
+
+        <!-- Por qué llegó acá -->
+        <article class="card highlight">
+          <header class="card-head">
+            <span class="card-tag warn">POR QUÉ EL AGENTE DUDÓ</span>
+          </header>
+          <div class="reason">
+            Coherencia cuidador masculino: el SL marcó "<strong>no vive en el hogar</strong>" + "migró por trabajo · 4 años en Argentina" + ocupación "<strong>Construcción</strong>". El agente no puede verificar si envía remesas regulares — eso afecta el cálculo de ingresos del hogar y el DEP final.
+          </div>
+          <div class="reason-meta">SOP §3.2 · confidence 0.62 · sugerencia: pedir aclaración al SL</div>
+        </article>
+
+        <!-- Foto y validación -->
+        <article class="card">
+          <header class="card-head">
+            <span class="card-tag">FOTOGRAFÍA · GUÍA ABRAHAM</span>
+            <span class="card-sub ok">aprobada · sin observación</span>
+          </header>
+          <div class="detail-photo">
+            <div class="photo-frame small">
+              <svg viewBox="0 0 200 240" class="photo-mock">
+                <rect width="200" height="240" fill="#E8E2D2"/>
+                <circle cx="100" cy="90" r="34" fill="#C8B998"/>
+                <path d="M 50 240 Q 100 140 150 240 Z" fill="#A89668"/>
+              </svg>
+            </div>
+            <ul class="photo-checks compact">
+              <li class="ok">Encuadre · cintura para arriba</li>
+              <li class="ok">Iluminación natural</li>
+              <li class="ok">Contexto visible</li>
+              <li class="ok">Edad aparente coherente con DOB</li>
+              <li class="ok">Sin datos personales</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Narrativa propuesta -->
+        <article class="card">
+          <header class="card-head">
+            <span class="card-tag">NARRATIVA · BORRADOR</span>
+            <span class="card-sub">PoC 3 · Claude Opus 4.7 · 126 palabras</span>
+          </header>
+          <blockquote class="draft">
+            <p>"Diego is a 9-year-old boy who lives with his mother and younger sister in the Tupuraya neighborhood of Cochabamba, Bolivia. His father has been working in construction in Argentina for the past four years. <mark>The family's monthly income is approximately USD 230, primarily from his mother's work as a seamstress.</mark> Diego is in third grade and his favorite subject is mathematics. He enjoys playing soccer with his cousins after school and drawing dinosaurs in his notebook. The family lives in a small home with electricity but limited access to drinking water, requiring a daily 15-minute walk to the community water point."</p>
+            <footer class="draft-foot">
+              <span>EN · 126 palabras</span>
+              <span class="draft-sep">·</span>
+              <span>QA cultural pasado</span>
+              <span class="draft-sep">·</span>
+              <span>sin datos sensibles</span>
+            </footer>
+          </blockquote>
+        </article>
+
+        <!-- DEP -->
+        <article class="card">
+          <header class="card-head">
+            <span class="card-tag">CÁLCULO DEP · COMPLETO</span>
+            <span class="card-sub">SÍ cumple · confidence 0.84</span>
+          </header>
+          <div class="dep-rows">
+            <div class="dep-row">
+              <span class="dep-lbl">Deprivación</span>
+              <div class="dep-bar"><div class="dep-fill" style="width: 81%"></div></div>
+              <span class="dep-val">81</span>
+            </div>
+            <div class="dep-row">
+              <span class="dep-lbl">Exclusión</span>
+              <div class="dep-bar"><div class="dep-fill" style="width: 58%"></div></div>
+              <span class="dep-val">58</span>
+            </div>
+            <div class="dep-row">
+              <span class="dep-lbl">Vulnerabilidad</span>
+              <div class="dep-bar"><div class="dep-fill" style="width: 85%"></div></div>
+              <span class="dep-val">85</span>
+            </div>
+          </div>
+          <div class="dep-just">
+            <strong>Justificación:</strong> ingresos USD 230/mes bajo umbral regional (D), acceso limitado a agua y salud a 25min (D+V), padre ausente sin remesas verificadas (V), composición monoparental femenina (E moderada).
+          </div>
+        </article>
+
+        <!-- Steps del agente -->
+        <article class="card">
+          <header class="card-head">
+            <span class="card-tag">RAZONAMIENTO DEL AGENTE</span>
+            <span class="card-sub">7 de 7 · completado</span>
+          </header>
+          <ol class="progress-steps compact">
+            <li class="ps done"><span class="ps-num">1</span><div class="ps-body"><div class="ps-title">Schema cargado · 50 campos</div></div></li>
+            <li class="ps done"><span class="ps-num">2</span><div class="ps-body"><div class="ps-title">Foto validada Guía Abraham</div></div></li>
+            <li class="ps done"><span class="ps-num">3</span><div class="ps-body"><div class="ps-title">Salvaguarda · pre-filtro pasado</div></div></li>
+            <li class="ps done"><span class="ps-num">4</span><div class="ps-body"><div class="ps-title">Coherencia cruzada · 1 advertencia (cuidador)</div></div></li>
+            <li class="ps done"><span class="ps-num">5</span><div class="ps-body"><div class="ps-title">Cálculo DEP · SÍ con confidence 0.84</div></div></li>
+            <li class="ps done"><span class="ps-num">6</span><div class="ps-body"><div class="ps-title">Narrativa EN generada · 126 palabras</div></div></li>
+            <li class="ps done"><span class="ps-num">7</span><div class="ps-body"><div class="ps-title">QA cultural · sin alertas</div></div></li>
+          </ol>
+        </article>
+
+      </div>
+
+      <div class="detail-actions">
+        <button class="btn primary">Aprobar y enviar a SF</button>
+        <button class="btn">Editar y aprobar</button>
+        <button class="btn ghost">Devolver al SL · pedir aclaración</button>
+      </div>
+
+    </aside>
+
+  </div>
+</body>
+</html>

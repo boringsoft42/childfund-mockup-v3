@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Asistente del Socio Local en visita domiciliaria — pantalla B del Orquestador v3">
+  <title>SL · Enrolamiento · Diego M. · BO-04472</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Newsreader:ital,wght@1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="tablet">
+
+  <!-- ============ TOP BAR ============ -->
+  <header class="tb-top">
+    <a href="index.html" class="tb-back" aria-label="Volver">←</a>
+    <div class="tb-context">
+      <div class="tb-row1">
+        <span class="tb-pill">Enrolamiento</span>
+        <span class="tb-sep">·</span>
+        <span>Wilma Quispe · SL Cochabamba 04</span>
+      </div>
+      <div class="tb-row2">
+        <span class="tb-gps">GPS captado · −17.394, −66.157</span>
+        <span class="tb-sep">·</span>
+        <span class="tb-sync"><span class="dot sync"></span> offline · 3 enviados pendientes</span>
+      </div>
+    </div>
+    <div class="tb-time">
+      <div class="tb-time-elapsed">00:08:42</div>
+      <div class="tb-time-label">tiempo en este caso</div>
+    </div>
+  </header>
+
+  <div class="tb-wrap">
+
+    <!-- ============ FORM COLUMN ============ -->
+    <main class="tb-form">
+
+      <header class="tb-form-head">
+        <div>
+          <div class="tb-crumb">Visita 2 de 5 · Tupuraya, zona urbana</div>
+          <h1>Nuevo participante</h1>
+          <div class="tb-form-sub">Diego M. · 9 años · captura iniciada 09:02</div>
+        </div>
+        <div class="tb-progress">
+          <svg viewBox="0 0 36 36" class="tb-ring">
+            <path class="tb-ring-bg" d="M18 2.0845
+              a 15.9155 15.9155 0 0 1 0 31.831
+              a 15.9155 15.9155 0 0 1 0 -31.831" />
+            <path class="tb-ring-fg" stroke-dasharray="68, 100" d="M18 2.0845
+              a 15.9155 15.9155 0 0 1 0 31.831
+              a 15.9155 15.9155 0 0 1 0 -31.831" />
+            <text x="18" y="20.5" class="tb-ring-text">68%</text>
+          </svg>
+          <div class="tb-progress-lbl">34/50 campos</div>
+        </div>
+      </header>
+
+      <!-- Sección 1: Inscripción -->
+      <section class="fs done">
+        <header class="fs-head">
+          <span class="fs-mark"></span>
+          <span class="fs-title">Inscripción</span>
+          <span class="fs-meta">1 campo · completo</span>
+        </header>
+      </section>
+
+      <!-- Sección 2: Participante / GPS -->
+      <section class="fs done">
+        <header class="fs-head">
+          <span class="fs-mark"></span>
+          <span class="fs-title">Participante · ubicación</span>
+          <span class="fs-meta">GPS automático</span>
+        </header>
+      </section>
+
+      <!-- Sección 3: Individuals (datos del niño) -->
+      <section class="fs done">
+        <header class="fs-head">
+          <span class="fs-mark"></span>
+          <span class="fs-title">Datos del niño/a</span>
+          <span class="fs-meta">5 campos · completo</span>
+        </header>
+        <div class="fs-body">
+          <div class="field row">
+            <label>Nombres</label>
+            <div class="val">Diego Mamani Q.</div>
+          </div>
+          <div class="field row">
+            <label>Fecha de nacimiento</label>
+            <div class="val">2016-04-12 · 9 años</div>
+          </div>
+          <div class="field row">
+            <label>Género</label>
+            <div class="val">M</div>
+          </div>
+          <div class="field row">
+            <label>Tipo de individuo</label>
+            <div class="val">Niño / programa regular</div>
+          </div>
+          <div class="field row">
+            <label>CAMEL ID</label>
+            <div class="val muted">(se asigna al guardar)</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Foto con validación -->
+      <section class="fs done photo">
+        <header class="fs-head">
+          <span class="fs-mark"></span>
+          <span class="fs-title">Fotografía · Guía Abraham</span>
+          <span class="fs-meta ok">aprobada</span>
+        </header>
+        <div class="photo-wrap">
+          <div class="photo-frame">
+            <!-- placeholder visual de la foto -->
+            <svg viewBox="0 0 200 240" class="photo-mock">
+              <rect width="200" height="240" fill="#E8E2D2"/>
+              <circle cx="100" cy="90" r="34" fill="#C8B998"/>
+              <path d="M 50 240 Q 100 140 150 240 Z" fill="#A89668"/>
+              <text x="100" y="230" text-anchor="middle" font-family="Inter" font-size="9" fill="#5C5340">retrato del niño</text>
+            </svg>
+          </div>
+          <ul class="photo-checks">
+            <li class="ok">Encuadre · cintura para arriba</li>
+            <li class="ok">Iluminación · natural sin sombra dura</li>
+            <li class="ok">Contexto · entorno visible</li>
+            <li class="ok">Edad aparente · 9-10 · coincide con DOB</li>
+            <li class="ok">Sin datos personales identificables</li>
+            <li class="ok">Sin terceros en el cuadro</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Sección 4.2: Conectividad -->
+      <section class="fs done">
+        <header class="fs-head">
+          <span class="fs-mark"></span>
+          <span class="fs-title">Conectividad y comunicación</span>
+          <span class="fs-meta">12 campos · completo</span>
+        </header>
+        <div class="fs-body collapsed">
+          <div class="field row"><label>Teléfono familia</label><div class="val">591-7234-5678 · personal · Smartphone</div></div>
+          <div class="field row"><label>WhatsApp</label><div class="val">Sí</div></div>
+          <div class="field row"><label>Internet en casa</label><div class="val">Sí · vía Smartphone</div></div>
+          <div class="field row"><label>Email familia</label><div class="val muted">(no tiene)</div></div>
+        </div>
+      </section>
+
+      <!-- Sección 4.3: Cuidador masculino — ACTIVA -->
+      <section class="fs active">
+        <header class="fs-head">
+          <span class="fs-mark"></span>
+          <span class="fs-title">Cuidador masculino</span>
+          <span class="fs-meta amber">en curso · 3/5</span>
+        </header>
+        <div class="fs-body">
+          <div class="field row">
+            <label>¿El padre o cuidador masculino vive en el hogar?</label>
+            <div class="val">No</div>
+          </div>
+          <div class="field row warn">
+            <label>¿Por qué no vive en el hogar?</label>
+            <div class="val">Migró por trabajo · 4 años en Argentina</div>
+            <span class="field-hint">El agente sugiere refinar: ¿envía remesas regulares? (afecta cálculo DEP)</span>
+          </div>
+          <div class="field row">
+            <label>¿Cuenta con fuente de empleo o ingresos?</label>
+            <div class="val">Sí · informal</div>
+          </div>
+          <div class="field row focus">
+            <label>Ocupación o fuente principal de ingreso</label>
+            <input type="text" value="Construcción" autofocus>
+            <span class="field-hint">capturando…</span>
+          </div>
+          <div class="field row pending">
+            <label>Tipo de empleo</label>
+            <div class="val muted">pendiente</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sección 4.4: Cuidador femenino -->
+      <section class="fs">
+        <header class="fs-head">
+          <span class="fs-mark"></span>
+          <span class="fs-title">Cuidador femenino</span>
+          <span class="fs-meta">5 campos · pendientes</span>
+        </header>
+      </section>
+
+      <!-- Resto colapsado -->
+      <section class="fs">
+        <header class="fs-head">
+          <span class="fs-mark"></span>
+          <span class="fs-title">Servicios básicos</span>
+          <span class="fs-meta">8 campos · pendientes</span>
+        </header>
+      </section>
+      <section class="fs">
+        <header class="fs-head">
+          <span class="fs-mark"></span>
+          <span class="fs-title">Vivienda</span>
+          <span class="fs-meta">5 campos · pendientes</span>
+        </header>
+      </section>
+      <section class="fs">
+        <header class="fs-head">
+          <span class="fs-mark"></span>
+          <span class="fs-title">Identidad y composición familiar</span>
+          <span class="fs-meta">6 campos · pendientes</span>
+        </header>
+      </section>
+      <section class="fs">
+        <header class="fs-head">
+          <span class="fs-mark"></span>
+          <span class="fs-title">Elegibilidad DEP</span>
+          <span class="fs-meta dep">decisión final · agente calculará</span>
+        </header>
+      </section>
+
+      <div class="tb-form-foot">
+        <button class="btn ghost">Guardar borrador</button>
+        <button class="btn" disabled>Enviar al Prestador · 16 campos faltan</button>
+      </div>
+
+    </main>
+
+    <!-- ============ ASSISTANT COLUMN ============ -->
+    <aside class="tb-assist">
+
+      <header class="tb-assist-head">
+        <div>
+          <div class="tb-assist-title">Asistente del proceso</div>
+          <div class="tb-assist-sub">Enrolamiento · Diego M. · en captura</div>
+        </div>
+        <button class="tb-assist-min" aria-label="Minimizar">⌃</button>
+      </header>
+
+      <div class="tb-assist-body">
+
+        <!-- Estado vivo · valida en tiempo real -->
+        <article class="card live">
+          <header class="card-head">
+            <span class="card-tag live-tag">VALIDACIÓN EN VIVO</span>
+            <span class="card-sub">5 chequeos automáticos · cada campo</span>
+          </header>
+          <ul class="live-checks">
+            <li class="ok">Datos del niño consistentes</li>
+            <li class="ok">Foto pasa Guía Abraham</li>
+            <li class="ok">Coordenadas GPS dentro de la comunidad declarada</li>
+            <li class="ok">Sin datos personales sensibles expuestos</li>
+            <li class="run">Revisando coherencia entre cuidador y ocupación <span class="ps-pulse"></span></li>
+          </ul>
+        </article>
+
+        <!-- Borrador de narrativa parcial -->
+        <article class="card">
+          <header class="card-head">
+            <span class="card-tag">BORRADOR NARRATIVA · EN</span>
+            <span class="card-sub">PoC 3 · Claude Opus 4.7 · 84 palabras · parcial</span>
+          </header>
+          <blockquote class="draft">
+            <p>"Diego is a 9-year-old boy who lives with his mother and younger sister in the Tupuraya neighborhood of Cochabamba, Bolivia. His father has been working in construction in Argentina for the past 4 years. <mark>The family's monthly income is [DATA-NEEDED: mother's income].</mark> Diego is in third grade. He enjoys [DATA-NEEDED: pending interests section]..."</p>
+            <footer class="draft-foot">
+              <span>se actualiza al completar cuidador femenino + sección servicios</span>
+            </footer>
+          </blockquote>
+        </article>
+
+        <!-- DEP calculator preview -->
+        <article class="card">
+          <header class="card-head">
+            <span class="card-tag">CÁLCULO DEP · PROYECCIÓN</span>
+            <span class="card-sub">con datos parciales · confidence baja aún</span>
+          </header>
+          <div class="dep-rows">
+            <div class="dep-row">
+              <span class="dep-lbl">Deprivación</span>
+              <div class="dep-bar"><div class="dep-fill" style="width: 78%"></div></div>
+              <span class="dep-val">78</span>
+            </div>
+            <div class="dep-row">
+              <span class="dep-lbl">Exclusión</span>
+              <div class="dep-bar"><div class="dep-fill" style="width: 55%"></div></div>
+              <span class="dep-val">55</span>
+            </div>
+            <div class="dep-row">
+              <span class="dep-lbl">Vulnerabilidad</span>
+              <div class="dep-bar"><div class="dep-fill" style="width: 82%"></div></div>
+              <span class="dep-val">82</span>
+            </div>
+          </div>
+          <div class="dep-rec">
+            Recomendación provisional: <strong>SÍ cumple DEP</strong> · confidence 0.71 · necesita completar servicios básicos para confirmar.
+          </div>
+        </article>
+
+        <!-- Progress card · steps del agente -->
+        <article class="card">
+          <header class="card-head">
+            <span class="card-tag">PROGRESO DEL AGENTE</span>
+            <span class="card-sub">4 de 7 · en curso</span>
+          </header>
+          <ol class="progress-steps">
+            <li class="ps done">
+              <span class="ps-num">1</span>
+              <div class="ps-body">
+                <div class="ps-title">Lectura del schema previo del hogar</div>
+                <div class="ps-sub">si la familia tuvo otro niño enrolado · 0 hallazgos</div>
+              </div>
+            </li>
+            <li class="ps done">
+              <span class="ps-num">2</span>
+              <div class="ps-body">
+                <div class="ps-title">Validación de foto · Guía Abraham</div>
+                <div class="ps-sub">aprobada · edad aparente coherente</div>
+              </div>
+            </li>
+            <li class="ps done">
+              <span class="ps-num">3</span>
+              <div class="ps-body">
+                <div class="ps-title">Pre-filtro de salvaguarda · sec 1-3</div>
+                <div class="ps-sub">sin datos sensibles · sin terceros</div>
+              </div>
+            </li>
+            <li class="ps done">
+              <span class="ps-num">4</span>
+              <div class="ps-body">
+                <div class="ps-title">Validación cruzada · conectividad</div>
+                <div class="ps-sub">WhatsApp activo · número del cuidador (no del niño)</div>
+              </div>
+            </li>
+            <li class="ps running">
+              <span class="ps-num">5</span>
+              <div class="ps-body">
+                <div class="ps-title">Coherencia cuidador masculino <span class="ps-pulse"></span></div>
+                <div class="ps-sub">refinando "Construcción" · puede ser albañil / obrero / contratista</div>
+              </div>
+            </li>
+            <li class="ps pending">
+              <span class="ps-num">6</span>
+              <div class="ps-body">
+                <div class="ps-title">Cálculo DEP final</div>
+                <div class="ps-sub">esperando · necesita servicios + vivienda</div>
+              </div>
+            </li>
+            <li class="ps pending">
+              <span class="ps-num">7</span>
+              <div class="ps-body">
+                <div class="ps-title">Narrativa EN final + traducción QA cultural</div>
+                <div class="ps-sub">PoC 1 + PoC 3 combinadas · al cerrar el form</div>
+              </div>
+            </li>
+          </ol>
+        </article>
+
+      </div>
+
+      <div class="composer">
+        <input type="text" placeholder="Preguntale algo al asistente…" aria-label="Mensaje">
+        <button class="send" aria-label="Enviar">→</button>
+      </div>
+
+    </aside>
+
+  </div>
+</body>
+</html>
